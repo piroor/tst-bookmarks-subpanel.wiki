@@ -58,11 +58,11 @@ Here is an example to apply color scheme matching to the [Dark Gold](https://add
 /* apply custom icon to Tree Style Tab: you need to check the UUID of the Tree Style Tab also. */
 @-moz-document url-prefix("moz-extension://<Tree Style Tab UUID>/sidebar/sidebar.html") {
   #subpanel-selector-anchor img[src^="moz-extension://"][src$="/resources/Bookmark.svg"] {
-    display: inline-block;
-    background: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0D%0A%0D%0A%20%3Cg%3E%0D%0A%20%20%3Ctitle%3ELayer%201%3C%2Ftitle%3E%0D%0A%20%20%3Cpath%20id%3D%22svg_1%22%20d%3D%22m15.845%2C6.064a1.1%2C1.1%200%200%200%20-0.845%2C-0.733l-4.089%2C-0.731l-1.926%2C-3.865a1.1%2C1.1%200%200%200%20-1.969%2C0l-1.927%2C3.865l-4.081%2C0.729a1.1%2C1.1%200%200%200%20-0.615%2C1.834l2.927%2C3.147l-0.609%2C4.36a1.1%2C1.1%200%200%200%201.6%2C1.127l3.689%2C-1.924l3.69%2C1.927a1.1%2C1.1%200%200%200%201.6%2C-1.127l-0.61%2C-4.363l2.926%2C-3.146a1.1%2C1.1%200%200%200%200.239%2C-1.1z%22%20fill%3D%22%23ff9603%22%2F%3E%0D%0A%20%3C%2Fg%3E%0D%0A%3C%2Fsvg%3E") no-repeat left / 1em 1em;
-    width: 1em;
-    height: 1em;
-    padding-left: 1em;
+    display: inline-block !important;
+    background: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0D%0A%0D%0A%20%3Cg%3E%0D%0A%20%20%3Ctitle%3ELayer%201%3C%2Ftitle%3E%0D%0A%20%20%3Cpath%20id%3D%22svg_1%22%20d%3D%22m15.845%2C6.064a1.1%2C1.1%200%200%200%20-0.845%2C-0.733l-4.089%2C-0.731l-1.926%2C-3.865a1.1%2C1.1%200%200%200%20-1.969%2C0l-1.927%2C3.865l-4.081%2C0.729a1.1%2C1.1%200%200%200%20-0.615%2C1.834l2.927%2C3.147l-0.609%2C4.36a1.1%2C1.1%200%200%200%201.6%2C1.127l3.689%2C-1.924l3.69%2C1.927a1.1%2C1.1%200%200%200%201.6%2C-1.127l-0.61%2C-4.363l2.926%2C-3.146a1.1%2C1.1%200%200%200%200.239%2C-1.1z%22%20fill%3D%22%23ff9603%22%2F%3E%0D%0A%20%3C%2Fg%3E%0D%0A%3C%2Fsvg%3E") no-repeat left / 1em 1em !important;
+    width: 1em !important;
+    height: 1em !important;
+    padding-left: 1em !important;
   }
 }
 
