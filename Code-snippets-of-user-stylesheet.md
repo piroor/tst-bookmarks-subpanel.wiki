@@ -93,7 +93,7 @@ Here is an example to apply color scheme matching to the [Dark Gold](https://add
 
   .row:hover,
   .row:hover * {
-    color: var(--item-text-color);
+    color: var(--item-text-color) !important;
     background: var(--item-bg-color-hover) !important;
   }
 
