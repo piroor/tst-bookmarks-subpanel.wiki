@@ -38,7 +38,7 @@ Root items have fixed IDs: `toolbar_____`, `menu________`, `unfiled_____` and `m
 ```css
 li[data-id="toolbar_____"],
 li[data-id="unfiled_____"] {
-  display: none;
+  display: none !important;
 }
 ```
 
@@ -46,7 +46,7 @@ li[data-id="unfiled_____"] {
 
 ```css
 #content {
-  scrollbar-width: none;
+  scrollbar-width: none !important;
 }
 ```
 
