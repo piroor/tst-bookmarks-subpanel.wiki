@@ -73,60 +73,44 @@ Here is an example to apply color scheme matching to the [Dark Gold](https://add
     --item-bg-color-active: #474749;
     --item-bg-color-hover: #5a5a5b;
     --item-text-color: #ff9603;
-
-    background: var(--item-bg-color);
-    color: var(--item-text-color);
   }
 
+  :root,
   #searchbar {
-    background: var(--item-bg-color);
+    background: var(--item-bg-color) !important;
   }
 
-  #searchbar:hover {
-    border-color: var(--item-text-color);
-  }
-
-  #searchbar.active {
-    border-color: var(--item-text-color);
-  }
-
+  :root,
+  #searchbar:hover,
+  #searchbar.active,
   #searchbar::before,
-  #searchbox-clear::before  {
-    background: var(--item-text-color);
-  }
-
-  #searchbox {
-    color: var(--item-text-color);
+  #searchbox-clear::before,
+  #searchbox,
+  .twisty::before,
+  .folder.collapsed > .row > .twisty::before {
+    color: var(--item-text-color) !important;
   }
 
   .row:hover,
   .row:hover * {
     color: var(--item-text-color);
-    background: var(--item-bg-color-hover);
+    background: var(--item-bg-color-hover) !important;
   }
 
   .active > .row,
   .active > .row *,
   .highlighted > .row,
   .highlighted > .row * {
-    color: var(--item-text-color);
-    background: var(--item-bg-color-active);
+    color: var(--item-text-color) !important;
+    background: var(--item-bg-color-active) !important;
   }
 
   #root.active .active > .row,
   #root.active .active > .row *,
   #root.active .highlighted > .row,
   #root.active .highlighted > .row * {
-    color: var(--item-text-color);
-    background: var(--item-bg-color-active);
-  }
-
-  .twisty::before {
-    color: var(--item-text-color);
-  }
-
-  .folder.collapsed > .row > .twisty::before {
-    color: var(--item-text-color);
+    color: var(--item-text-color) !important;
+    background: var(--item-bg-color-active) !important;
   }
 
   .folder > .row > .label::before {
